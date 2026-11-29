@@ -1,6 +1,6 @@
 # Anime Tracker · Documentación
 
-**Versión 2.0** · Aplicación web en Python para llevar una lista de seguimiento de anime por perfil y por temporada.
+**Versión 2.1** · Aplicación web en Python para llevar una lista de seguimiento de anime por perfil y por temporada.
 
 ## 1. Descripción
 
@@ -47,7 +47,7 @@ Anime Tracker permite que cada perfil lleve su lista de temporadas: cuántos epi
 
 ## 5. Reglas de negocio
 
-Definidas en `reglas_negocio.toml` (clave, título, descripción, severidad, historia y criterio de aceptación) y programadas en `app/reglas.py`. RN-002 también indica el patrón que debe aparecer en el código. Cada una tiene pruebas en `tests/test_reglas.py` con su clave en el nombre de la prueba (por ejemplo, `test_rn004_...`).
+Programadas en `app/reglas.py`. Cada una tiene pruebas en `tests/test_reglas.py` con su clave en el nombre de la prueba (por ejemplo, `test_rn004_...`).
 
 | Clave | Regla | Severidad | Historia | Criterio de aceptación |
 |---|---|---|---|---|
